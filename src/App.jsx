@@ -258,7 +258,7 @@ export default function App() {
         {/* ── Desktop header (hidden on mobile) ───────────── */}
         <div className="desktop-header" style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", marginBottom:"1.25rem" }}>
           <div>
-            <h1 style={{ fontSize:22, fontWeight:600, margin:0, letterSpacing:"-0.3px" }}>{greeting}, Aadarsh 👋</h1>
+            <h1 style={{ fontSize:22, fontWeight:600, margin:0, letterSpacing:"-0.3px" }}>{greeting}, Deepika 👋</h1>
             <p style={{ fontSize:13, color:text2, margin:"4px 0 0", display:"flex", alignItems:"center", gap:6 }}>
               <i className="ti ti-calendar-event" style={{ fontSize:12 }} />{dayName}, {dateStr}
             </p>
@@ -285,7 +285,7 @@ export default function App() {
 
         {/* ── Mobile greeting (shown on mobile) ───────────── */}
         <div className="mobile-greeting">
-          <h1 style={{ fontSize:19, fontWeight:600, margin:"0 0 2px", letterSpacing:"-0.3px" }}>{greeting}, Aadarsh 👋</h1>
+          <h1 style={{ fontSize:19, fontWeight:600, margin:"0 0 2px", letterSpacing:"-0.3px" }}>{greeting}, Deepika 👋</h1>
           <p style={{ fontSize:12, color:text2, margin:0 }}>{dateStr}</p>
         </div>
 
